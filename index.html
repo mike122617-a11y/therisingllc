@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>The Rising LLC</title>
-  <meta name="description" content="The Rising LLC is a modern self-development ecosystem for mind, body, and soul." />
+  <meta name="description" content="The Rising LLC is a modern personal development ecosystem for mind, body, and soul." />
   <style>
     :root {
       --gold: #b98522;
@@ -51,11 +51,6 @@
       mix-blend-mode: multiply;
     }
 
-    .hero {
-      text-align: center;
-      padding: 10px 0 74px;
-    }
-
     .eyebrow {
       color: var(--gold);
       letter-spacing: .24em;
@@ -65,21 +60,12 @@
       margin: 0 0 36px;
     }
 
-    h1 {
-      font-size: clamp(2.35rem, 5vw, 5.45rem);
-      line-height: .96;
-      max-width: 960px;
-      margin: 0 auto 22px;
-      letter-spacing: -.045em;
+    h2 {
+      font-size: clamp(2rem, 3vw, 3rem);
+      line-height: 1.08;
+      margin: 0 0 18px;
       font-weight: 500;
-    }
-
-    .hero p {
-      max-width: 760px;
-      margin: 0 auto;
-      font-family: Arial, Helvetica, sans-serif;
-      font-size: clamp(1.08rem, 1.9vw, 1.28rem);
-      color: var(--soft-ink);
+      letter-spacing: -.025em;
     }
 
     .gold-rule {
@@ -94,26 +80,23 @@
       padding: 76px 0;
     }
 
-    .mission {
+    .ecosystem {
       text-align: center;
       max-width: 860px;
       margin: 0 auto;
     }
 
-    h2 {
-      font-size: clamp(2rem, 3vw, 3rem);
-      line-height: 1.08;
-      margin: 0 0 18px;
-      font-weight: 500;
-      letter-spacing: -.025em;
-    }
-
-    .mission p, .founder p {
+    .ecosystem p, .founder p {
       font-family: Arial, Helvetica, sans-serif;
       color: var(--soft-ink);
       font-size: 1.08rem;
       margin: 0 auto;
       max-width: 760px;
+    }
+
+    .ecosystem-section {
+      padding-top: 64px;
+      padding-bottom: 50px;
     }
 
     .cards {
@@ -165,6 +148,13 @@
       color: var(--soft-ink);
       margin: 0 0 28px;
       font-size: 1rem;
+    }
+
+    .card-links {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
     }
 
     .link {
@@ -229,6 +219,7 @@
     @media (max-width: 850px) {
       .cards, .founder-wrap { grid-template-columns: 1fr; }
       section { padding: 56px 0; }
+      .ecosystem-section { padding-top: 56px; }
       .founder-wrap { gap: 28px; }
       .founder-image { aspect-ratio: 16 / 10; }
     }
@@ -240,53 +231,51 @@
       <img class="brand-mark" src="The%20Rising%20LLC%20Logo%20(Black).png" alt="The Rising LLC logo" />
     </header>
 
-    <section class="hero container" aria-labelledby="hero-title">
-      <h1 id="hero-title">The Mission: 8+ billion.</h1>
-      <p>To encourage every person in the world to grow or prosper through passionate, strong, courageous, confident, and life-affirming words and practices, aiming to protect and invigorate human dignity and personal freedom.</p>
-    </section>
-
-    <div class="gold-rule"></div>
-
-    <section class="container">
-      <div class="mission">
-        <h2>The Complete Self-Development Ecosystem.</h2>
+    <section class="container ecosystem-section">
+      <div class="ecosystem">
+        <h2>The Complete Personal Development Ecosystem.</h2>
         <p>If you value mind, body, and soul as channels of vitality, wellness, and positivity, you'll feel at home here. The Rising LLC brings together books, media, reflections, conversations, and experiences designed to help people live with greater clarity, strength, and purpose.</p>
       </div>
     </section>
 
+    <div class="gold-rule"></div>
+
     <section class="container" aria-labelledby="gateway-title">
-      <div class="mission">
+      <div class="ecosystem">
         <p class="eyebrow">Explore the ecosystem</p>
         <h2 id="gateway-title">Three pathways. One philosophy.</h2>
       </div>
 
       <div class="cards">
-        <a class="card" href="https://www.youtube.com/@openmike25" target="_blank" rel="noopener noreferrer" aria-label="Visit Open Mike">
+        <article class="card">
           <div>
             <div class="icon">🎙</div>
             <h3>Open Mike</h3>
             <p>Conversations, reflections, and ideas for living with purpose, energy, and perspective.</p>
           </div>
-          <span class="link">Visit Open Mike →</span>
-        </a>
+          <div class="card-links">
+            <a class="link" href="https://www.youtube.com/@openmike25" target="_blank" rel="noopener noreferrer">Visit Open Mike on YouTube →</a>
+            <a class="link" href="https://open.spotify.com/show/6e1j1KutJlJtDjhhoeARMM?si=kY2mJvdOSli63rv_1CShFQ" target="_blank" rel="noopener noreferrer">Visit Open Mike on Spotify →</a>
+          </div>
+        </article>
 
-        <a class="card" href="https://www.amazon.com/author/therising" target="_blank" rel="noopener noreferrer" aria-label="Explore Words to Live By">
+        <article class="card">
           <div>
             <div class="icon">☀</div>
-            <h3>Words to Live By</h3>
+            <h3>Books</h3>
             <p>Books and videos built around timeless wisdom, daily reflection, and personal growth.</p>
           </div>
-          <span class="link">Explore Words to Live By →</span>
-        </a>
+          <a class="link" href="https://www.amazon.com/author/therising" target="_blank" rel="noopener noreferrer">Explore the Books →</a>
+        </article>
 
-        <a class="card" href="https://www.youtube.com/playlist?list=PLg6N_YjcyWhvOFJLgMh3VGrCmHDb0Xk1_" target="_blank" rel="noopener noreferrer" aria-label="Explore Fit Over Forty">
+        <article class="card">
           <div>
             <div class="icon">↗</div>
-            <h3>Fit Over Forty</h3>
-            <p>A practical, positive approach to vitality, strength, wellness, and aging powerfully.</p>
+            <h3>Support the Mission</h3>
+            <p>Live Well. Grow Strong. Do Good.</p>
           </div>
-          <span class="link">Explore Fit Over Forty →</span>
-        </a>
+          <a class="link" href="https://buymeacoffee.com/pdqr9yakq3" target="_blank" rel="noopener noreferrer">Donate →</a>
+        </article>
       </div>
     </section>
 
@@ -307,7 +296,7 @@
       <div class="footer-tag">Mind • Body • Soul</div>
       <div>© The Rising LLC</div>
       <div class="footer-links">
-        <a href= "mailto:therisingllc29@gmail.com">Email</a>
+        <a href="mailto:therisingllc29@gmail.com">Email</a>
         <a href="https://www.youtube.com/@openmike25" target="_blank" rel="noopener noreferrer">YouTube</a>
         <a href="https://www.linkedin.com/in/mikesprouse/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a href="https://www.amazon.com/author/therising" target="_blank" rel="noopener noreferrer">Amazon</a>
