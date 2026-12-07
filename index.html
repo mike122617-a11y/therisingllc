@@ -190,6 +190,106 @@
     .founder .eyebrow { margin-bottom: 14px; }
     .founder p { color: rgba(255,255,255,.76); margin: 0; }
 
+    .rising-consulting {
+      background-color: #F5F1E8;
+      color: #091725;
+      border-radius: 12px;
+      padding: 40px;
+      max-width: 900px;
+      margin: 40px auto;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    .rising-consulting-header {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      margin-bottom: 28px;
+    }
+
+    .rising-consulting-heading { flex: 1; }
+
+    .rising-consulting-eyebrow {
+      color: #8E7041;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .rising-consulting h2 {
+      font-family: Georgia, serif;
+      font-size: clamp(32px, 5vw, 46px);
+      font-weight: 500;
+      line-height: 1.15;
+      color: #091725;
+      margin: 0 0 20px;
+    }
+
+    .rising-consulting-divider {
+      width: 55px;
+      height: 2px;
+      background-color: #B99A61;
+      margin: 20px 0;
+    }
+
+    .rising-consulting-subtitle {
+      color: #45545E;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .rising-consulting-image {
+      width: 36%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      border-radius: 8px;
+      display: block;
+    }
+
+    .rising-consulting p {
+      color: #091725;
+      font-size: 16px;
+      line-height: 1.8;
+      margin: 0 0 20px;
+      max-width: none;
+    }
+
+    .rising-consulting-selective {
+      color: #45545E !important;
+      font-size: 15px !important;
+      font-style: italic;
+    }
+
+    .rising-consulting-button {
+      display: block;
+      background-color: #091725;
+      color: #D4B47D !important;
+      text-align: center;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 600;
+      padding: 18px 24px;
+      border-radius: 5px;
+      margin-top: 26px;
+      transition: background-color 0.2s ease;
+    }
+
+    .rising-consulting-button:hover,
+    .rising-consulting-button:focus-visible {
+      background-color: #20384B;
+    }
+
+    .rising-consulting-footer {
+      text-align: center;
+      color: #45545E;
+      font-size: 13px;
+      letter-spacing: 0.5px;
+      margin-top: 16px;
+    }
+
     footer {
       text-align: center;
       padding: 46px 0 54px;
@@ -223,6 +323,24 @@
       .founder-wrap { gap: 28px; }
       .founder-image { aspect-ratio: 16 / 10; }
     }
+
+    @media (max-width: 600px) {
+      .rising-consulting {
+        padding: 26px;
+        margin: 25px 15px;
+      }
+
+      .rising-consulting-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+      }
+
+      .rising-consulting-image {
+        width: 100%;
+        aspect-ratio: 16 / 10;
+      }
+    }
   </style>
 </head>
 <body>
@@ -236,6 +354,38 @@
         <h2>The Complete Personal Development Ecosystem.</h2>
         <p>If you value mind, body, and soul as channels of vitality, wellness, and positivity, you'll feel at home here. The Rising LLC brings together books, media, reflections, conversations, and experiences designed to help people live with greater clarity, strength, and purpose.</p>
       </div>
+    </section>
+
+    <div class="gold-rule"></div>
+
+    <section class="rising-consulting" id="private-consulting">
+      <div class="rising-consulting-header">
+        <div class="rising-consulting-heading">
+          <div class="rising-consulting-eyebrow">THE RISING &middot; PRIVATE CONSULTING</div>
+          <h2>Invest in What Comes Next.</h2>
+          <div class="rising-consulting-divider"></div>
+          <div class="rising-consulting-subtitle">
+            Personal Growth. Professional Growth.<br />
+            An Integrated Life.
+          </div>
+        </div>
+        <img
+          class="rising-consulting-image"
+          src="consulting-office.jpg"
+          alt="An elegant executive office with warm natural light"
+        >
+      </div>
+
+      <p>Michael C. Sprouse, Sr. offers private, one-on-one consulting for individuals seeking meaningful growth, greater clarity and a more intentional approach to their personal and professional lives.</p>
+      <p>Drawing on experience in executive leadership, entrepreneurship, personal development and reinvention, each engagement is tailored to the individual and their unique circumstances.</p>
+      <p class="rising-consulting-selective">Private engagements are considered on a selective basis.</p>
+
+      <a
+        class="rising-consulting-button"
+        href="mailto:therisingllc29@gmail.com?subject=Private%20Consulting%20Inquiry"
+      >Private Consulting Inquiries</a>
+
+      <div class="rising-consulting-footer">Confidential. Personalized. Purposeful.</div>
     </section>
 
     <div class="gold-rule"></div>
